@@ -1,0 +1,26 @@
+name: Propose a Chromatica Research Topic or Dataset
+description: Request a new color science monograph, architectural standard conversion, or open benchmark dataset on analogouscolor.com/journal.
+title: "[Research]: "
+labels: ["research-request", "chromatica"]
+body:
+  - type: input
+    id: topic_title
+    attributes:
+      label: Research Topic or Color Standard
+      placeholder: "e.g., PANTONE to OKLCH Metameric Deviation or Japanese Meiji Textile Dyes"
+    validations:
+      required: true
+  - type: textarea
+    id: knowledge_gap
+    attributes:
+      label: What Knowledge Gap Does This Fill?
+      description: Explain why designers, architects, or accessibility engineers struggle to find quantitative data on this subject.
+    validations:
+      required: true
+  - type: textarea
+    id: dataset_wish
+    attributes:
+      label: Requested Benchmark Dataset or Tool Bridge
+      placeholder: "CSV/JSON swatches + APCA contrast pairs + Tailwind v4 @theme tokens"
+    validations:
+      required: false

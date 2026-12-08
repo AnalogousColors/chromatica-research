@@ -1,0 +1,54 @@
+name: Sync Chromatica Journal Dispatches
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync_rss:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sync Latest Dispatches From Chromatica RSS
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('node:fs');
+            const res = await fetch('https://analogouscolor.com/journal/feed.xml');
+            if (!res.ok) {
+              core.warning(`RSS fetch returned ${res.status}`);
+              return;
+            }
+            const xml = await res.text();
+            const items = [...xml.matchAll(/<item>[\s\S]*?<title><!\[CDATA\[(.*?)\]\]><\/title>[\s\S]*?<link>(.*?)<\/link>[\s\S]*?<category><!\[CDATA\[(.*?)\]\]><\/category>/g)];
+            if (items.length === 0) return;
+
+            const catalog = {
+              journal: 'Chromatica Journal',
+              publisher: 'Analogous Design Lab',
+              rssFeed: 'https://analogouscolor.com/journal/feed.xml',
+              journalHome: 'https://analogouscolor.com/journal',
+              totalDispatches: items.length,
+              dispatches: items.map((m) => ({
+                title: m[1],
+                category: m[3],
+                url: m[2],
+                markdownUrl: `${m[2]}.md`,
+              })),
+            };
+            fs.writeFileSync('datasets/chromatica-dispatches.json', JSON.stringify(catalog, null, 2) + '\n');
+
+      - name: Commit Dataset Updates If Changed
+        run: |
+          if [ -n "$(git status --porcelain datasets/chromatica-dispatches.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add datasets/chromatica-dispatches.json
+            git commit -m "chore: sync latest Chromatica Journal dispatches from RSS"
+            git push
+          fi

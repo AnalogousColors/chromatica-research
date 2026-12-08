@@ -1,0 +1,98 @@
+{
+  "$schema": "https://analogouscolor.com/schemas/chromatica-dataset-v1.json",
+  "title": "2027 Photometric & OKLCH Color Forecast Swatches",
+  "sourceDispatch": "https://analogouscolor.com/journal/2027-color-trends-and-oklch-design-palettes",
+  "markdownTwin": "https://analogouscolor.com/journal/2027-color-trends-and-oklch-design-palettes.md",
+  "methodology": "OKLCH CSS Color 4 + APCA-W3 (0.0.98G-4g)",
+  "anchors": [
+    {
+      "name": "Transformative Bio-Teal",
+      "hex": "#0D9488",
+      "oklch": "oklch(0.60 0.11 184)",
+      "role": "Primary Restorative Accent"
+    },
+    {
+      "name": "Olive Green",
+      "hex": "#556B2F",
+      "oklch": "oklch(0.49 0.09 125)",
+      "role": "Biophilic Botanical Anchor"
+    },
+    {
+      "name": "Champagne Mist",
+      "hex": "#F7E7CE",
+      "oklch": "oklch(0.93 0.04 79)",
+      "role": "Warm Glare-Free Neutral Ground"
+    },
+    {
+      "name": "Alabaster",
+      "hex": "#F8F7F4",
+      "oklch": "oklch(0.976 0.004 91.4)",
+      "role": "Off-White Reading Surface"
+    },
+    {
+      "name": "Mineral Greige",
+      "hex": "#B9B2A8",
+      "oklch": "oklch(0.76 0.02 74)",
+      "role": "Structural Container Tone"
+    },
+    {
+      "name": "Dusk Indigo",
+      "hex": "#3B3A54",
+      "oklch": "oklch(0.36 0.05 280)",
+      "role": "High-Contrast Twilight Accent"
+    },
+    {
+      "name": "Warm Charcoal",
+      "hex": "#2D2B28",
+      "oklch": "oklch(0.29 0.006 78.2)",
+      "role": "Matte Paper Body Ink"
+    }
+  ],
+  "verifiedPairs": [
+    {
+      "pair": "Warm Charcoal on Champagne Mist",
+      "fg": "#2D2B28",
+      "bg": "#F7E7CE",
+      "apcaAbsLc": 87.7,
+      "wcagRatio": 11.61,
+      "halationRisk": false,
+      "usage": "Body copy and long-form editorial prose"
+    },
+    {
+      "pair": "Champagne Mist on Dusk Indigo",
+      "fg": "#F7E7CE",
+      "bg": "#3B3A54",
+      "apcaAbsLc": 84.8,
+      "wcagRatio": 9.0,
+      "halationRisk": false,
+      "usage": "Dark surface cards and badges"
+    },
+    {
+      "pair": "Olive Green on Champagne Mist",
+      "fg": "#556B2F",
+      "bg": "#F7E7CE",
+      "apcaAbsLc": 66.6,
+      "wcagRatio": 4.89,
+      "halationRisk": false,
+      "usage": "Headings, UI labels, and botanical accents"
+    },
+    {
+      "pair": "White Ink on Transformative Bio-Teal",
+      "fg": "#FFFFFF",
+      "bg": "#0D9488",
+      "apcaAbsLc": 70.0,
+      "wcagRatio": 3.74,
+      "halationRisk": false,
+      "usage": "Primary buttons and pill CTAs"
+    },
+    {
+      "pair": "Transformative Bio-Teal on Alabaster",
+      "fg": "#0D9488",
+      "bg": "#F8F7F4",
+      "apcaAbsLc": 59.7,
+      "wcagRatio": 3.49,
+      "halationRisk": false,
+      "usage": "Large headlines, icons, and active underlines"
+    }
+  ]
+}

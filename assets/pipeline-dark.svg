@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 228" width="1200" height="228" fill="none" role="img" aria-labelledby="ch-pipe-title-d">
+  <title id="ch-pipe-title-d">Chromatica 4-Stage Perceptual Color Research Pipeline (Dark)</title>
+  <defs>
+    <clipPath id="ch-pipe-clip-d">
+      <rect width="1200" height="228" rx="22"/>
+    </clipPath>
+    <filter id="ch-pipe-blur-d" x="-30%" y="-40%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+    <linearGradient id="ch-pipe-bg-d" x1="0" y1="0" x2="1200" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090D"/>
+      <stop offset="100%" stop-color="#0C0D14"/>
+    </linearGradient>
+    <linearGradient id="ch-pipe-laser-d" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="38%" stop-color="#0D9488"/>
+      <stop offset="72%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#F7E7CE"/>
+    </linearGradient>
+    <style>
+      @keyframes chLaserFlowD {
+        to { stroke-dashoffset: -48; }
+      }
+      .ch-flow { animation: chLaserFlowD 1.6s linear infinite; }
+      .ch-sans { font-family: 'General Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+      .ch-mono { font-family: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#ch-pipe-clip-d)">
+    <rect width="1200" height="228" fill="url(#ch-pipe-bg-d)"/>
+    <g filter="url(#ch-pipe-blur-d)">
+      <ellipse cx="210" cy="114" rx="190" ry="88" fill="#0D9488" fill-opacity="0.18"/>
+      <ellipse cx="620" cy="114" rx="210" ry="88" fill="#6366F1" fill-opacity="0.18"/>
+      <ellipse cx="1010" cy="114" rx="180" ry="88" fill="#F7E7CE" fill-opacity="0.10"/>
+    </g>
+    <rect x="1" y="1" width="1198" height="226" rx="21" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+    <line x1="28" y1="1.5" x2="1172" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+
+    <!-- Flowing Chromatic Conduits (strictly in inter-card gaps) -->
+    <g>
+      <line x1="286" y1="114" x2="322" y2="114" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+      <line class="ch-flow" x1="286" y1="114" x2="322" y2="114" stroke="#2DD4BF" stroke-width="2.5" stroke-dasharray="6 8" stroke-linecap="round"/>
+      <circle cx="286" cy="114" r="3" fill="#34D399"/>
+      <circle cx="322" cy="114" r="3" fill="#2DD4BF"/>
+
+      <line x1="582" y1="114" x2="618" y2="114" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+      <line class="ch-flow" x1="582" y1="114" x2="618" y2="114" stroke="#818CF8" stroke-width="2.5" stroke-dasharray="6 8" stroke-linecap="round"/>
+      <circle cx="582" cy="114" r="3" fill="#2DD4BF"/>
+      <circle cx="618" cy="114" r="3" fill="#818CF8"/>
+
+      <line x1="878" y1="114" x2="914" y2="114" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+      <line class="ch-flow" x1="878" y1="114" x2="914" y2="114" stroke="#FDE68A" stroke-width="2.5" stroke-dasharray="6 8" stroke-linecap="round"/>
+      <circle cx="878" cy="114" r="3" fill="#818CF8"/>
+      <circle cx="914" cy="114" r="3" fill="#FDE68A"/>
+    </g>
+
+    <!-- Stage 1 -->
+    <g transform="translate(28, 32)">
+      <rect width="256" height="164" rx="16" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="16" y1="1" x2="240" y2="1" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1"/>
+      <rect x="18" y="18" width="84" height="22" rx="11" fill="#064E3B" fill-opacity="0.7" stroke="#34D399" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="60" y="32.5" text-anchor="middle" fill="#6EE7B7" font-size="10" font-weight="700" class="ch-mono">01. OPTICS</text>
+      <text x="18" y="66" fill="#F4F4F5" font-size="16" font-weight="700" class="ch-sans">Ocular Biology</text>
+      <text x="18" y="88" fill="#A1A1AA" font-size="12" class="ch-sans">OLED halation ceiling,</text>
+      <text x="18" y="106" fill="#A1A1AA" font-size="12" class="ch-sans">astigmatism &amp; glare vectors</text>
+      <text x="18" y="142" fill="#34D399" font-size="10.5" font-weight="600" class="ch-mono">W3C WCAG 3 &#8226; CIE LMS</text>
+    </g>
+
+    <!-- Stage 2 -->
+    <g transform="translate(324, 32)">
+      <rect width="256" height="164" rx="16" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="16" y1="1" x2="240" y2="1" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1"/>
+      <rect x="18" y="18" width="94" height="22" rx="11" fill="#134E4A" fill-opacity="0.7" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="65" y="32.5" text-anchor="middle" fill="#5EEAD4" font-size="10" font-weight="700" class="ch-mono">02. MATH</text>
+      <text x="18" y="66" fill="#F4F4F5" font-size="16" font-weight="700" class="ch-sans">OKLCH + APCA-W3</text>
+      <text x="18" y="88" fill="#A1A1AA" font-size="12" class="ch-sans">Perceptual lightness steps,</text>
+      <text x="18" y="106" fill="#A1A1AA" font-size="12" class="ch-sans">Display P3 gamut clamping</text>
+      <text x="18" y="142" fill="#2DD4BF" font-size="10.5" font-weight="600" class="ch-mono">|Lc| &#8805; 75 &#8226; &#916;E &lt; 1.0</text>
+    </g>
+
+    <!-- Stage 3 -->
+    <g transform="translate(620, 32)">
+      <rect width="256" height="164" rx="16" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="16" y1="1" x2="240" y2="1" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1"/>
+      <rect x="18" y="18" width="102" height="22" rx="11" fill="#312E81" fill-opacity="0.7" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="69" y="32.5" text-anchor="middle" fill="#A5B4FC" font-size="10" font-weight="700" class="ch-mono">03. DATASETS</text>
+      <text x="18" y="66" fill="#F4F4F5" font-size="16" font-weight="700" class="ch-sans">Open JSON &amp; CLI</text>
+      <text x="18" y="88" fill="#A1A1AA" font-size="12" class="ch-sans">W3C DTCG tokens, CSS v4,</text>
+      <text x="18" y="106" fill="#A1A1AA" font-size="12" class="ch-sans">Brettel CVD matrix vectors</text>
+      <text x="18" y="142" fill="#A5B4FC" font-size="10.5" font-weight="600" class="ch-mono">MIT &#8226; Zero Dependencies</text>
+    </g>
+
+    <!-- Stage 4 -->
+    <g transform="translate(916, 32)">
+      <rect width="256" height="164" rx="16" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="16" y1="1" x2="240" y2="1" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1"/>
+      <rect x="18" y="18" width="114" height="22" rx="11" fill="#451A03" fill-opacity="0.65" stroke="#FCD34D" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="75" y="32.5" text-anchor="middle" fill="#FDE68A" font-size="10" font-weight="700" class="ch-mono">04. PRODUCTION</text>
+      <text x="18" y="66" fill="#F4F4F5" font-size="16" font-weight="700" class="ch-sans">Design Systems</text>
+      <text x="18" y="88" fill="#A1A1AA" font-size="12" class="ch-sans">EU EAA 2025 &amp; ADA ready</text>
+      <text x="18" y="106" fill="#A1A1AA" font-size="12" class="ch-sans">verified light/dark tokens</text>
+      <text x="18" y="142" fill="#FDE68A" font-size="10.5" font-weight="600" class="ch-mono">analogouscolor.com &#8594;</text>
+    </g>
+  </g>
+</svg>

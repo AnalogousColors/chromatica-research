@@ -1,0 +1,62 @@
+{
+  "title": "Aging-Retina Crystalline Lens Attenuation Contrast Matrix (APCA-W3 vs WCAG 2.1)",
+  "sourceDispatch": "https://analogouscolor.com/journal/why-colors-look-faded-to-older-eyes-the-biological-query-that-builds-trust",
+  "markdownTwin": "https://analogouscolor.com/journal/why-colors-look-faded-to-older-eyes-the-biological-query-that-builds-trust.md",
+  "linearRgbFilter": {
+    "r": "0.95*r + 0.05*g",
+    "g": "0.90*g + 0.05*b",
+    "b": "0.58*b"
+  },
+  "samples": [
+    {
+      "pair": "Cobalt Blue on Non-Glare Milk (Primary Link)",
+      "fg": "#1E40AF",
+      "bg": "#F8FAFC",
+      "baselineLc": 86.0,
+      "agingEyeLc": 82.2,
+      "deltaLc": -3.8,
+      "baselineWcag": 8.34,
+      "agingEyeWcag": 7.84
+    },
+    {
+      "pair": "Soft Sky Blue on Obsidian Slate (Dark Mode Link)",
+      "fg": "#93C5FD",
+      "bg": "#0F172A",
+      "baselineLc": 68.1,
+      "agingEyeLc": 65.1,
+      "deltaLc": -3.0,
+      "baselineWcag": 9.9,
+      "agingEyeWcag": 9.41
+    },
+    {
+      "pair": "Muted Slate Gray on White (Naive Secondary Text)",
+      "fg": "#64748B",
+      "bg": "#FFFFFF",
+      "baselineLc": 73.0,
+      "agingEyeLc": 69.8,
+      "deltaLc": -3.2,
+      "baselineWcag": 4.76,
+      "agingEyeWcag": 4.65
+    },
+    {
+      "pair": "Obsidian Slate Ink on Non-Glare Milk (Body Copy)",
+      "fg": "#0F172A",
+      "bg": "#F8FAFC",
+      "baselineLc": 101.4,
+      "agingEyeLc": 97.3,
+      "deltaLc": -4.1,
+      "baselineWcag": 17.06,
+      "agingEyeWcag": 16.12
+    },
+    {
+      "pair": "Solar Ochre Gold on Obsidian Slate (Warm Dark Accent)",
+      "fg": "#D97706",
+      "bg": "#0F172A",
+      "baselineLc": 42.1,
+      "agingEyeLc": 39.9,
+      "deltaLc": -2.2,
+      "baselineWcag": 5.6,
+      "agingEyeWcag": 5.29
+    }
+  ]
+}
