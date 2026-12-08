@@ -1,0 +1,53 @@
+{
+  "title": "APCA-W3 (0.0.98G-4g) & OLED Astigmatic Halation Test Vectors",
+  "sourceDispatch": "https://analogouscolor.com/journal/apca-vs-wcag-2-1-the-emerging-contrast-paradigm-for-high-density-dark-modes",
+  "markdownTwin": "https://analogouscolor.com/journal/apca-vs-wcag-2-1-the-emerging-contrast-paradigm-for-high-density-dark-modes.md",
+  "liveVerifier": "https://analogouscolor.com/verify",
+  "vectors": [
+    {
+      "name": "Pure White on Obsidian (Astigmatic Halation Trap)",
+      "fg": "#FFFFFF",
+      "bg": "#09090B",
+      "fgOklch": { "l": 1, "c": 0, "h": 89.9 },
+      "apcaAbsLc": 107.8,
+      "wcagRatio": 19.9,
+      "halationSeverity": "severe"
+    },
+    {
+      "name": "Alabaster on Obsidian (Excess Luminance Warning)",
+      "fg": "#F8F7F4",
+      "bg": "#09090B",
+      "fgOklch": { "l": 0.976, "c": 0.004, "h": 91.4 },
+      "apcaAbsLc": 102.5,
+      "wcagRatio": 18.57,
+      "halationSeverity": "moderate"
+    },
+    {
+      "name": "Stepped Zinc on Obsidian (Calibrated Safe Dark Mode)",
+      "fg": "#E4E4E7",
+      "bg": "#09090B",
+      "fgOklch": { "l": 0.92, "c": 0.004, "h": 286.3 },
+      "apcaAbsLc": 90.4,
+      "wcagRatio": 15.68,
+      "halationSeverity": "none"
+    },
+    {
+      "name": "Charcoal on Matte Paper (Daylight Reading Surface)",
+      "fg": "#18181B",
+      "bg": "#FAF9F6",
+      "fgOklch": { "l": 0.21, "c": 0.006, "h": 285.9 },
+      "apcaAbsLc": 100.9,
+      "wcagRatio": 16.83,
+      "halationSeverity": "none"
+    },
+    {
+      "name": "Calibrated Amber on Dark Zinc (Interactive Focus)",
+      "fg": "#FACC15",
+      "bg": "#18181B",
+      "fgOklch": { "l": 0.861, "c": 0.173, "h": 91.9 },
+      "apcaAbsLc": 77.6,
+      "wcagRatio": 11.57,
+      "halationSeverity": "none"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "journal": "Chromatica Journal",
+  "publisher": "Analogous Design Lab",
+  "rssFeed": "https://analogouscolor.com/journal/feed.xml",
+  "journalHome": "https://analogouscolor.com/journal",
+  "totalDispatches": 18,
+  "dispatches": [
+    {
+      "title": "2027 Color Trends: Warm Neutrals, Olive Botanicals, Champagne & OKLCH Systems",
+      "category": "Design Systems & OKLCH",
+      "url": "https://analogouscolor.com/journal/2027-color-trends-and-oklch-design-palettes",
+      "markdownUrl": "https://analogouscolor.com/journal/2027-color-trends-and-oklch-design-palettes.md"
+    },
+    {
+      "title": "The Physics of Wide-Gamut Color: Why Display P3 and OKLCH Defy Traditional CSS Gamuts",
+      "category": "Design Systems & OKLCH",
+      "url": "https://analogouscolor.com/journal/the-physics-of-wide-gamut-color-why-display-p3-and-oklch-defy-traditional-css-gamuts",
+      "markdownUrl": "https://analogouscolor.com/journal/the-physics-of-wide-gamut-color-why-display-p3-and-oklch-defy-traditional-css-gamuts.md"
+    },
+    {
+      "title": "Why Analogous Colors Dominate Modern Design",
+      "category": "Design Systems & OKLCH",
+      "url": "https://analogouscolor.com/journal/why-analogous-colors-dominate-modern-design",
+      "markdownUrl": "https://analogouscolor.com/journal/why-analogous-colors-dominate-modern-design.md"
+    },
+    {
+      "title": "Why Modern Design Systems Are Migrating from HSL to OKLCH for Dynamic Theme Generation",
+      "category": "Design Systems & OKLCH",
+      "url": "https://analogouscolor.com/journal/why-modern-design-systems-are-migrating-from-hsl-to-oklch",
+      "markdownUrl": "https://analogouscolor.com/journal/why-modern-design-systems-are-migrating-from-hsl-to-oklch.md"
+    },
+    {
+      "title": "Engineering 11-Step Perceptual OKLAB Shade Ramps for Tailwind CSS Systems",
+      "category": "Design Systems & OKLCH",
+      "url": "https://analogouscolor.com/journal/engineering-11-step-perceptual-oklab-shade-ramps-for-tailwind-css-systems",
+      "markdownUrl": "https://analogouscolor.com/journal/engineering-11-step-perceptual-oklab-shade-ramps-for-tailwind-css-systems.md"
+    },
+    {
+      "title": "APCA vs WCAG 2.1: The Emerging Contrast Paradigm for High-Density Dark Modes",
+      "category": "Accessibility & APCA",
+      "url": "https://analogouscolor.com/journal/apca-vs-wcag-2-1-the-emerging-contrast-paradigm-for-high-density-dark-modes",
+      "markdownUrl": "https://analogouscolor.com/journal/apca-vs-wcag-2-1-the-emerging-contrast-paradigm-for-high-density-dark-modes.md"
+    },
+    {
+      "title": "Why Colors Look Faded to Older Eyes: The Biological Query That Builds Trust",
+      "category": "Vision Psychophysics",
+      "url": "https://analogouscolor.com/journal/why-colors-look-faded-to-older-eyes-the-biological-query-that-builds-trust",
+      "markdownUrl": "https://analogouscolor.com/journal/why-colors-look-faded-to-older-eyes-the-biological-query-that-builds-trust.md"
+    },
+    {
+      "title": "Retinal Lateral Inhibition: Designing Palettes for the Bezold Optical Assimilation Effect",
+      "category": "Vision Psychophysics",
+      "url": "https://analogouscolor.com/journal/retinal-lateral-inhibition-designing-palettes-for-the-bezold-optical-assimilation-effect",
+      "markdownUrl": "https://analogouscolor.com/journal/retinal-lateral-inhibition-designing-palettes-for-the-bezold-optical-assimilation-effect.md"
+    },
+    {
+      "title": "NCS Natural Colour System: The Nordic Architectural Standard with Zero English Competition",
+      "category": "Architectural Optics & LRV",
+      "url": "https://analogouscolor.com/journal/ncs-natural-colour-system-the-nordic-architectural-standard-with-zero-english-competition",
+      "markdownUrl": "https://analogouscolor.com/journal/ncs-natural-colour-system-the-nordic-architectural-standard-with-zero-english-competition.md"
+    },
+    {
+      "title": "RAL to HEX: The German Industrial Color Standard Architects Actually Use",
+      "category": "Architectural Optics & LRV",
+      "url": "https://analogouscolor.com/journal/ral-to-hex-the-german-industrial-color-standard-architects-actually-use",
+      "markdownUrl": "https://analogouscolor.com/journal/ral-to-hex-the-german-industrial-color-standard-architects-actually-use.md"
+    },
+    {
+      "title": "Light Reflectance Value (LRV) and Photometric Color Systems in Sustainable Architecture",
+      "category": "Architectural Optics & LRV",
+      "url": "https://analogouscolor.com/journal/light-reflectance-value-lrv-and-photometric-color-systems-in-sustainable-architecture",
+      "markdownUrl": "https://analogouscolor.com/journal/light-reflectance-value-lrv-and-photometric-color-systems-in-sustainable-architecture.md"
+    },
+    {
+      "title": "The Cadmium vs. Phthalo Paradox: Why Physical RYB Mixing Defies Digital Gamuts",
+      "category": "Pigments & Physical Media",
+      "url": "https://analogouscolor.com/journal/the-cadmium-vs-phthalo-paradox-why-physical-ryb-mixing-defies-digital-gamuts",
+      "markdownUrl": "https://analogouscolor.com/journal/the-cadmium-vs-phthalo-paradox-why-physical-ryb-mixing-defies-digital-gamuts.md"
+    },
+    {
+      "title": "Nihon no Dentōshoku: Japan's Traditional Heritage Color Palette",
+      "category": "Global Semiotics & Culture",
+      "url": "https://analogouscolor.com/journal/nihon-no-dent-shoku-japan-s-traditional-heritage-color-palette",
+      "markdownUrl": "https://analogouscolor.com/journal/nihon-no-dent-shoku-japan-s-traditional-heritage-color-palette.md"
+    },
+    {
+      "title": "Obangsaek: Korea's Five Cardinal Colors and Cultural Meaning",
+      "category": "Global Semiotics & Culture",
+      "url": "https://analogouscolor.com/journal/obangsaek-korea-s-five-cardinal-colors-and-cultural-meaning",
+      "markdownUrl": "https://analogouscolor.com/journal/obangsaek-korea-s-five-cardinal-colors-and-cultural-meaning.md"
+    },
+    {
+      "title": "British vs. American Colour: Why 'Colour' Opens Low-KD Ranking in Commonwealth Markets",
+      "category": "Global Semiotics & Culture",
+      "url": "https://analogouscolor.com/journal/british-vs-american-colour-why-colour-opens-low-kd-ranking-in-commonwealth-markets",
+      "markdownUrl": "https://analogouscolor.com/journal/british-vs-american-colour-why-colour-opens-low-kd-ranking-in-commonwealth-markets.md"
+    },
+    {
+      "title": "Global Chromatic Semiotics: Localizing Analogous Brand Systems Across 16 World Cultures",
+      "category": "Global Semiotics & Culture",
+      "url": "https://analogouscolor.com/journal/global-chromatic-semiotics-localizing-analogous-brand-systems-across-16-world-cultures",
+      "markdownUrl": "https://analogouscolor.com/journal/global-chromatic-semiotics-localizing-analogous-brand-systems-across-16-world-cultures.md"
+    },
+    {
+      "title": "Biophilic Chromatic Harmonies: Engineering Terracotta, Ochre, and Sage Sequences",
+      "category": "Daily Color Pairings",
+      "url": "https://analogouscolor.com/journal/biophilic-chromatic-harmonies-engineering-terracotta-ochre-and-sage-sequences",
+      "markdownUrl": "https://analogouscolor.com/journal/biophilic-chromatic-harmonies-engineering-terracotta-ochre-and-sage-sequences.md"
+    },
+    {
+      "title": "Paleta de Cores Análogas: Brazilian Portuguese Color Palette Guide",
+      "category": "Daily Color Pairings",
+      "url": "https://analogouscolor.com/journal/paleta-de-cores-an-logas-brazilian-portuguese-color-palette-guide",
+      "markdownUrl": "https://analogouscolor.com/journal/paleta-de-cores-an-logas-brazilian-portuguese-color-palette-guide.md"
+    }
+  ]
+}

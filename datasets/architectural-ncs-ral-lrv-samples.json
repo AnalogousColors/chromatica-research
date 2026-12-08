@@ -1,0 +1,25 @@
+{
+  "title": "Architectural Color Standards: Nordic NCS & German RAL Calibrated OKLCH Samples",
+  "sources": [
+    "https://analogouscolor.com/journal/ncs-natural-colour-system-the-nordic-architectural-standard-with-zero-english-competition",
+    "https://analogouscolor.com/journal/ral-to-hex-the-german-industrial-color-standard-architects-actually-use",
+    "https://analogouscolor.com/journal/light-reflectance-value-lrv-and-photometric-color-systems-in-sustainable-architecture"
+  ],
+  "liveTool": "https://analogouscolor.com/architectural-palette",
+  "nordicNcs": [
+    { "code": "NCS S 0502-Y", "name": "Stockholmsvit", "hex": "#F5F3E9", "oklch": "oklch(0.96 0.015 88)" },
+    { "code": "NCS S 2005-Y20R", "name": "Gotland Limestone", "hex": "#D6CEBF", "oklch": "oklch(0.83 0.018 78)" },
+    { "code": "NCS S 2570-Y90R", "name": "Traditional Falu Röd", "hex": "#9E2A2B", "oklch": "oklch(0.42 0.16 28)" },
+    { "code": "NCS S 6020-B50G", "name": "Nordic Fjord Pine", "hex": "#325450", "oklch": "oklch(0.38 0.05 180)" },
+    { "code": "NCS S 9000-N", "name": "Nordic Carbon Neutral", "hex": "#1A1A1A", "oklch": "oklch(0.18 0.002 260)" },
+    { "code": "NCS S 0500-N", "name": "Kritvit / Chalk White", "hex": "#F8F7F4", "oklch": "oklch(0.98 0.002 90)" }
+  ],
+  "germanRalClassic": [
+    { "code": "RAL 7016", "name": "Anthrazitgrau", "hex": "#383E42", "oklch": "oklch(0.32 0.012 215)" },
+    { "code": "RAL 9016", "name": "Verkehrsweiß", "hex": "#F6F6F6", "oklch": "oklch(0.97 0.005 240)" },
+    { "code": "RAL 9010", "name": "Reinweiß", "hex": "#F1ECE1", "oklch": "oklch(0.95 0.015 90)" },
+    { "code": "RAL 7035", "name": "Lichtgrau", "hex": "#D7D7D7", "oklch": "oklch(0.86 0.005 260)" },
+    { "code": "RAL 9005", "name": "Tiefschwarz", "hex": "#151619", "oklch": "oklch(0.12 0.004 260)" },
+    { "code": "RAL 6005", "name": "Moosgrün", "hex": "#2F4538", "oklch": "oklch(0.34 0.045 155)" }
+  ]
+}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Chromatica Research: Open Color Science, OKLCH & APCA Metrology Archive"
+message: "If you cite Chromatica Journal dispatches or benchmark datasets in your design system documentation or academic work, please use this metadata."
+type: software
+authors:
+  - family-names: "Anand"
+    given-names: "Sudarshan"
+    alias: "SudarshanAnand"
+repository-code: "https://github.com/AnalogousColors/chromatica-research"
+url: "https://analogouscolor.com/journal"
+abstract: "Open-access benchmark datasets, reproducible APCA-W3 & OLED halation pair measurements, 2027 OKLCH design token forecasts, and structured citation index for Chromatica Journal by Analogous Design Lab."
+keywords:
+  - oklch
+  - apca-w3
+  - design-systems
+  - color-science
+  - architectural-optics
+  - chromatic-semiotics
+  - accessibility
+license: MIT
+version: "2026.12"
+date-released: "2026-12-08"

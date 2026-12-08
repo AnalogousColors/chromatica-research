@@ -1,0 +1,12 @@
+/* 2027 Photometric OKLCH Forecast — Tailwind CSS v4 @theme
+   Source monograph: https://analogouscolor.com/journal/2027-color-trends-and-oklch-design-palettes */
+
+@theme {
+  --color-forecast-bio-teal: oklch(0.60 0.11 184);
+  --color-forecast-olive-green: oklch(0.49 0.09 125);
+  --color-forecast-champagne: oklch(0.93 0.04 79);
+  --color-forecast-alabaster: oklch(0.976 0.004 91.4);
+  --color-forecast-mineral-greige: oklch(0.76 0.02 74);
+  --color-forecast-dusk-indigo: oklch(0.36 0.05 280);
+  --color-forecast-warm-charcoal: oklch(0.29 0.006 78.2);
+}
