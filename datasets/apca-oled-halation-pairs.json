@@ -9,45 +9,95 @@
       "fg": "#FFFFFF",
       "bg": "#09090B",
       "fgOklch": { "l": 1, "c": 0, "h": 89.9 },
+      "apcaSignedLc": -107.8,
       "apcaAbsLc": 107.8,
+      "polarity": "light-on-dark",
       "wcagRatio": 19.9,
-      "halationSeverity": "severe"
+      "halationSeverity": "severe",
+      "reversed": {
+        "fg": "#09090B",
+        "bg": "#FFFFFF",
+        "apcaSignedLc": 105.9,
+        "apcaAbsLc": 105.9,
+        "polarity": "dark-on-light",
+        "wcagRatio": 19.9
+      }
     },
     {
       "name": "Alabaster on Obsidian (Excess Luminance Warning)",
       "fg": "#F8F7F4",
       "bg": "#09090B",
       "fgOklch": { "l": 0.976, "c": 0.004, "h": 91.4 },
+      "apcaSignedLc": -102.5,
       "apcaAbsLc": 102.5,
+      "polarity": "light-on-dark",
       "wcagRatio": 18.57,
-      "halationSeverity": "moderate"
+      "halationSeverity": "moderate",
+      "reversed": {
+        "fg": "#09090B",
+        "bg": "#F8F7F4",
+        "apcaSignedLc": 101.1,
+        "apcaAbsLc": 101.1,
+        "polarity": "dark-on-light",
+        "wcagRatio": 18.57
+      }
     },
     {
       "name": "Stepped Zinc on Obsidian (Calibrated Safe Dark Mode)",
       "fg": "#E4E4E7",
       "bg": "#09090B",
       "fgOklch": { "l": 0.92, "c": 0.004, "h": 286.3 },
+      "apcaSignedLc": -90.4,
       "apcaAbsLc": 90.4,
+      "polarity": "light-on-dark",
       "wcagRatio": 15.68,
-      "halationSeverity": "none"
+      "halationSeverity": "none",
+      "reversed": {
+        "fg": "#09090B",
+        "bg": "#E4E4E7",
+        "apcaSignedLc": 90.1,
+        "apcaAbsLc": 90.1,
+        "polarity": "dark-on-light",
+        "wcagRatio": 15.68
+      }
     },
     {
       "name": "Charcoal on Matte Paper (Daylight Reading Surface)",
       "fg": "#18181B",
       "bg": "#FAF9F6",
       "fgOklch": { "l": 0.21, "c": 0.006, "h": 285.9 },
+      "apcaSignedLc": 100.9,
       "apcaAbsLc": 100.9,
+      "polarity": "dark-on-light",
       "wcagRatio": 16.83,
-      "halationSeverity": "none"
+      "halationSeverity": "none",
+      "reversed": {
+        "fg": "#FAF9F6",
+        "bg": "#18181B",
+        "apcaSignedLc": -102.8,
+        "apcaAbsLc": 102.8,
+        "polarity": "light-on-dark",
+        "wcagRatio": 16.83
+      }
     },
     {
       "name": "Calibrated Amber on Dark Zinc (Interactive Focus)",
       "fg": "#FACC15",
       "bg": "#18181B",
       "fgOklch": { "l": 0.861, "c": 0.173, "h": 91.9 },
+      "apcaSignedLc": -77.6,
       "apcaAbsLc": 77.6,
+      "polarity": "light-on-dark",
       "wcagRatio": 11.57,
-      "halationSeverity": "none"
+      "halationSeverity": "none",
+      "reversed": {
+        "fg": "#18181B",
+        "bg": "#FACC15",
+        "apcaSignedLc": 77.9,
+        "apcaAbsLc": 77.9,
+        "polarity": "dark-on-light",
+        "wcagRatio": 11.57
+      }
     }
   ]
 }

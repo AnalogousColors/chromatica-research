@@ -53,7 +53,9 @@
       "pair": "Warm Charcoal on Champagne Mist",
       "fg": "#2D2B28",
       "bg": "#F7E7CE",
+      "apcaSignedLc": 87.7,
       "apcaAbsLc": 87.7,
+      "polarity": "dark-on-light",
       "wcagRatio": 11.61,
       "halationRisk": false,
       "usage": "Body copy and long-form editorial prose"
@@ -62,7 +64,9 @@
       "pair": "Champagne Mist on Dusk Indigo",
       "fg": "#F7E7CE",
       "bg": "#3B3A54",
+      "apcaSignedLc": -84.8,
       "apcaAbsLc": 84.8,
+      "polarity": "light-on-dark",
       "wcagRatio": 9.0,
       "halationRisk": false,
       "usage": "Dark surface cards and badges"
@@ -71,7 +75,9 @@
       "pair": "Olive Green on Champagne Mist",
       "fg": "#556B2F",
       "bg": "#F7E7CE",
+      "apcaSignedLc": 66.6,
       "apcaAbsLc": 66.6,
+      "polarity": "dark-on-light",
       "wcagRatio": 4.89,
       "halationRisk": false,
       "usage": "Headings, UI labels, and botanical accents"
@@ -80,7 +86,9 @@
       "pair": "White Ink on Transformative Bio-Teal",
       "fg": "#FFFFFF",
       "bg": "#0D9488",
+      "apcaSignedLc": -70.0,
       "apcaAbsLc": 70.0,
+      "polarity": "light-on-dark",
       "wcagRatio": 3.74,
       "halationRisk": false,
       "usage": "Primary buttons and pill CTAs"
@@ -89,7 +97,9 @@
       "pair": "Transformative Bio-Teal on Alabaster",
       "fg": "#0D9488",
       "bg": "#F8F7F4",
+      "apcaSignedLc": 59.7,
       "apcaAbsLc": 59.7,
+      "polarity": "dark-on-light",
       "wcagRatio": 3.49,
       "halationRisk": false,
       "usage": "Large headlines, icons, and active underlines"
